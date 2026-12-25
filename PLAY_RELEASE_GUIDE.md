@@ -18,9 +18,9 @@ The release work is on `claude/app-play-store-status-0n6ygo` in **both** repos. 
 `orders-hub-FE` → **Settings → Pages** → Source: **Deploy from a branch** → Branch: `main`, folder: `/docs` → Save.
 
 After a minute these must open:
-- https://rohit-munde.github.io/orders-hub-FE/privacy.html
-- https://rohit-munde.github.io/orders-hub-FE/terms.html
-- https://rohit-munde.github.io/orders-hub-FE/delete-account.html
+- https://ordershub.in/privacy.html
+- https://ordershub.in/terms.html
+- https://ordershub.in/delete-account.html
 
 The pages list `advaancer@gmail.com` as the support email. Use the same address as the Play Console contact email and the Google Cloud user support email.
 
@@ -58,9 +58,9 @@ Leave the existing **Web** client as it is. The app and backend already use it.
 **Google Auth Platform → Branding:**
 - App name: `OrdersHub`
 - User support email and developer contact: your support email
-- App home page: `https://rohit-munde.github.io/orders-hub-FE/`
-- Privacy policy: `https://rohit-munde.github.io/orders-hub-FE/privacy.html`
-- Terms of service: `https://rohit-munde.github.io/orders-hub-FE/terms.html`
+- App home page: `https://ordershub.in/`
+- Privacy policy: `https://ordershub.in/privacy.html`
+- Terms of service: `https://ordershub.in/terms.html`
 
 **Audience:** set the publishing status to **In production**. Until Google verifies the Gmail permission, this allows up to 100 users in total. They see an "unverified app" warning but are not signed out every 7 days, which is what happens in Testing mode. That suits the closed test.
 
@@ -86,7 +86,7 @@ If it fails, send Claude the failing step's log. This is the first time the Andr
 
 Answers that match how OrdersHub actually works:
 
-**Privacy policy:** `https://rohit-munde.github.io/orders-hub-FE/privacy.html`
+**Privacy policy:** `https://ordershub.in/privacy.html`
 
 **App access:** "All or some functionality is restricted" → add instructions:
 > Open the app, read the "How OrdersHub uses your Gmail" notice and tap **Agree & continue**. Sign in with Google using the test account below and allow read-only Gmail access. Google may show an "unverified app" warning while our Gmail verification is in review: tap **Advanced → Go to OrdersHub**. The test inbox holds sample order emails, so orders appear on the home screen within a minute. Tap an order that is out for delivery and then **Show OTP** to see the delivery OTP lookup. Username: `<test gmail>` Password: `<password>`
@@ -111,7 +111,7 @@ Create a fresh Gmail account for reviewers. Turn **off** 2-step verification on 
 |---|---|
 | Does your app collect or share user data? | Yes |
 | Is all data encrypted in transit? | Yes |
-| Can users request deletion? | Yes: in-app, plus `https://rohit-munde.github.io/orders-hub-FE/delete-account.html` |
+| Can users request deletion? | Yes: in-app, plus `https://ordershub.in/delete-account.html` |
 
 Data types to declare (all **collected**, none **shared**; service providers acting for you don't count as sharing):
 
@@ -153,7 +153,7 @@ Don't declare location, contacts, photos, device IDs, app activity or crash logs
 >
 > OrdersHub's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 
-**Category:** Shopping. **Contact email:** your support email. **Website:** `https://rohit-munde.github.io/orders-hub-FE/`
+**Category:** Shopping. **Contact email:** your support email. **Website:** `https://ordershub.in/`
 
 **Graphics:**
 - App icon: 512 × 512 PNG (Claude can generate this from the app icon)
@@ -186,5 +186,5 @@ Don't declare location, contacts, photos, device IDs, app activity or crash logs
 | Upload key SHA-1 | `23:0F:53:DE:40:85:FF:7D:F6:28:1F:69:9E:59:36:FD:F6:E9:7D:4B` |
 | Debug key SHA-1 | `5E:8F:16:06:2E:A3:CD:2C:4A:0D:54:78:76:BA:A6:F3:8C:AB:F6:25` |
 | Production API | `https://orders-hub-be-production.up.railway.app` |
-| Privacy policy | `https://rohit-munde.github.io/orders-hub-FE/privacy.html` |
-| Account deletion page | `https://rohit-munde.github.io/orders-hub-FE/delete-account.html` |
+| Privacy policy | `https://ordershub.in/privacy.html` |
+| Account deletion page | `https://ordershub.in/delete-account.html` |
