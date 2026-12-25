@@ -38,9 +38,10 @@ export function resolveLocalApiBaseUrl(
 
 const metroScriptUrl = NativeModules.SourceCode?.scriptURL as string | undefined;
 
-// Public legal pages, served by GitHub Pages from the docs/ folder of the orders-hub-FE repository.
+// Public legal pages, served by GitHub Pages from the docs/ folder of the orders-hub-FE repository
+// on the custom domain set in docs/CNAME.
 // Google Play and Google's OAuth review both need these links to be reachable without signing in.
-const LEGAL_PAGES_BASE_URL = 'https://rohit-munde.github.io/orders-hub-FE';
+const LEGAL_PAGES_BASE_URL = 'https://ordershub.in';
 
 export const legalLinks = {
   privacyPolicy: `${LEGAL_PAGES_BASE_URL}/privacy.html`,
